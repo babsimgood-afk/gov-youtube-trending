@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T06:24:48.958224+00:00",
- "generated_at_kst": "2026.11.30 15:24",
+ "generated_at": "2026-11-30T06:26:25.621967+00:00",
+ "generated_at_kst": "2026.11.30 15:26",
  "window_days": 7,
  "min_views": 1000,
  "channel_count": 51,
@@ -68,12 +68,12 @@
    "url": "https://www.youtube.com/watch?v=gLmmIeUXWG0",
    "thumbnail": "https://i4.ytimg.com/vi/gLmmIeUXWG0/hqdefault.jpg",
    "published": "2026-11-24T02:45:20+00:00",
-   "views": 942246,
+   "views": 949444,
    "channel": "행정안전부",
    "category": "부",
    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 969.39,
+   "baseline_median": 854,
+   "ratio": 1111.76,
    "is_short": true,
    "rank_views": 1,
    "rank_surge": 1
@@ -104,8 +104,8 @@
    "channel": "행정안전부",
    "category": "부",
    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 633.4,
+   "baseline_median": 854,
+   "ratio": 720.92,
    "is_short": true,
    "rank_views": 3,
    "rank_surge": 2
@@ -136,8 +136,8 @@
    "channel": "행정안전부",
    "category": "부",
    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 397.4,
+   "baseline_median": 854,
+   "ratio": 452.31,
    "is_short": false,
    "rank_views": 5,
    "rank_surge": 3
@@ -196,11 +196,11 @@
    "url": "https://www.youtube.com/watch?v=IBZ1adFe1Ho",
    "thumbnail": "https://i2.ytimg.com/vi/IBZ1adFe1Ho/hqdefault.jpg",
    "published": "2026-11-24T11:33:35+00:00",
-   "views": 333053,
+   "views": 333054,
    "channel": "국토교통부",
    "category": "부",
    "channel_id": "UC0G0Z05LATPtpUkxeOrEjOA",
-   "baseline_median": 331628,
+   "baseline_median": 331629,
    "ratio": 1.0,
    "is_short": true,
    "rank_views": 9,
@@ -216,11 +216,11 @@
    "channel": "국토교통부",
    "category": "부",
    "channel_id": "UC0G0Z05LATPtpUkxeOrEjOA",
-   "baseline_median": 331628,
+   "baseline_median": 331629,
    "ratio": 0.89,
    "is_short": true,
    "rank_views": 10,
-   "rank_surge": 111
+   "rank_surge": 110
   },
   {
    "id": "n7jLxGTm8dY",
@@ -228,15 +228,15 @@
    "url": "https://www.youtube.com/watch?v=n7jLxGTm8dY",
    "thumbnail": "https://i3.ytimg.com/vi/n7jLxGTm8dY/hqdefault.jpg",
    "published": "2026-11-28T02:00:07+00:00",
-   "views": 293149,
+   "views": 293393,
    "channel": "기상청",
    "category": "청",
    "channel_id": "UCI110BywhJpYRC1XY_rSMiQ",
    "baseline_median": 4334,
-   "ratio": 67.64,
+   "ratio": 67.7,
    "is_short": false,
    "rank_views": 11,
-   "rank_surge": 10
+   "rank_surge": 11
   },
   {
    "id": "0gppVsA2EYI",
@@ -264,8 +264,8 @@
    "channel": "행정안전부",
    "category": "부",
    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 241.45,
+   "baseline_median": 854,
+   "ratio": 274.81,
    "is_short": true,
    "rank_views": 13,
    "rank_surge": 5
@@ -360,27 +360,11 @@
    "channel": "문화체육관광부",
    "category": "부",
    "channel_id": "UCXXA3M3rNQ1NTJZyUJOekPw",
-   "baseline_median": 43304,
+   "baseline_median": 43305,
    "ratio": 3.3,
    "is_short": true,
    "rank_views": 19,
    "rank_surge": 47
-  },
-  {
-   "id": "lwHLGccepRQ",
-   "title": "수출 1조 달러, 내 살림으로 이어지려면? 일자리·주거·서민금융 정책 방향",
-   "url": "https://www.youtube.com/watch?v=lwHLGccepRQ",
-   "thumbnail": "https://i1.ytimg.com/vi/lwHLGccepRQ/hqdefault.jpg",
-   "published": "2026-11-26T09:40:35+00:00",
-   "views": 110900,
-   "channel": "재정경제부",
-   "category": "부",
-   "channel_id": "UCnrPF6de3KuHZy3c2ZkqcMA",
-   "baseline_median": 18374,
-   "ratio": 6.04,
-   "is_short": false,
-   "rank_views": 20,
-   "rank_surge": 38
   },
   {
    "id": "PBQUf0u54Ag",
@@ -388,14 +372,14 @@
    "url": "https://www.youtube.com/watch?v=PBQUf0u54Ag",
    "thumbnail": "https://i1.ytimg.com/vi/PBQUf0u54Ag/hqdefault.jpg",
    "published": "2026-11-24T07:30:14+00:00",
-   "views": 110777,
+   "views": 110994,
    "channel": "법제처",
    "category": "처",
    "channel_id": "UCBzWK8pO62qviwa0yPQWo3w",
    "baseline_median": 91115,
    "ratio": 1.22,
    "is_short": true,
-   "rank_views": 21,
+   "rank_views": 20,
    "rank_surge": 88
   },
   {
@@ -408,11 +392,27 @@
    "channel": "새만금개발청",
    "category": "청",
    "channel_id": "UCzjakUdlodfWxjliHmzgNYw",
-   "baseline_median": 2824,
-   "ratio": 38.91,
+   "baseline_median": 2782,
+   "ratio": 39.5,
+   "is_short": false,
+   "rank_views": 21,
+   "rank_surge": 16
+  },
+  {
+   "id": "lwHLGccepRQ",
+   "title": "수출 1조 달러, 내 살림으로 이어지려면? 일자리·주거·서민금융 정책 방향",
+   "url": "https://www.youtube.com/watch?v=lwHLGccepRQ",
+   "thumbnail": "https://i1.ytimg.com/vi/lwHLGccepRQ/hqdefault.jpg",
+   "published": "2026-11-26T09:40:35+00:00",
+   "views": 95343,
+   "channel": "재정경제부",
+   "category": "부",
+   "channel_id": "UCnrPF6de3KuHZy3c2ZkqcMA",
+   "baseline_median": 18374,
+   "ratio": 5.19,
    "is_short": false,
    "rank_views": 22,
-   "rank_surge": 16
+   "rank_surge": 38
   },
   {
    "id": "quC9T76x5sA",
@@ -452,15 +452,15 @@
    "url": "https://www.youtube.com/watch?v=SrXgUiHD35Y",
    "thumbnail": "https://i4.ytimg.com/vi/SrXgUiHD35Y/hqdefault.jpg",
    "published": "2026-11-23T15:26:14+00:00",
-   "views": 87627,
+   "views": 87681,
    "channel": "보건복지부",
    "category": "부",
    "channel_id": "UCRsetXyMdNsR4M9KvA-a_fg",
    "baseline_median": 1515,
-   "ratio": 57.84,
+   "ratio": 57.88,
    "is_short": true,
    "rank_views": 25,
-   "rank_surge": 11
+   "rank_surge": 12
   },
   {
    "id": "57l5C2BVfdU",
@@ -479,6 +479,22 @@
    "rank_surge": 64
   },
   {
+   "id": "1ME0movL6_E",
+   "title": "🎉 12년 만의 세계 1위! 대한민국이 해냈습니다!",
+   "url": "https://www.youtube.com/watch?v=1ME0movL6_E",
+   "thumbnail": "https://i2.ytimg.com/vi/1ME0movL6_E/hqdefault.jpg",
+   "published": "2026-11-24T05:42:55+00:00",
+   "views": 83891,
+   "channel": "행정안전부",
+   "category": "부",
+   "channel_id": "UCzteSXznVjwESizsCcSKSWw",
+   "baseline_median": 854,
+   "ratio": 98.23,
+   "is_short": true,
+   "rank_views": 27,
+   "rank_surge": 8
+  },
+  {
    "id": "-9IQNkFN4wU",
    "title": "하트시그널 이규빈 사무관은 왜 세종시에 살고 있을까? | 이어보기 1화",
    "url": "https://www.youtube.com/watch?v=-9IQNkFN4wU",
@@ -491,24 +507,8 @@
    "baseline_median": 1753,
    "ratio": 47.72,
    "is_short": false,
-   "rank_views": 27,
-   "rank_surge": 13
-  },
-  {
-   "id": "1ME0movL6_E",
-   "title": "🎉 12년 만의 세계 1위! 대한민국이 해냈습니다!",
-   "url": "https://www.youtube.com/watch?v=1ME0movL6_E",
-   "thumbnail": "https://i2.ytimg.com/vi/1ME0movL6_E/hqdefault.jpg",
-   "published": "2026-11-24T05:42:55+00:00",
-   "views": 82799,
-   "channel": "행정안전부",
-   "category": "부",
-   "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 85.18,
-   "is_short": true,
    "rank_views": 28,
-   "rank_surge": 8
+   "rank_surge": 13
   },
   {
    "id": "oxPpRZtg4G0",
@@ -516,7 +516,7 @@
    "url": "https://www.youtube.com/watch?v=oxPpRZtg4G0",
    "thumbnail": "https://i4.ytimg.com/vi/oxPpRZtg4G0/hqdefault.jpg",
    "published": "2026-11-25T09:23:34+00:00",
-   "views": 74735,
+   "views": 74775,
    "channel": "국방부",
    "category": "부",
    "channel_id": "UCoreZRRtVpu521wZNJWfUqQ",
@@ -568,8 +568,8 @@
    "channel": "중소벤처기업부",
    "category": "부",
    "channel_id": "UCaiBniKLomFVHcb5zt3lnfQ",
-   "baseline_median": 5079,
-   "ratio": 13.35,
+   "baseline_median": 5075,
+   "ratio": 13.36,
    "is_short": false,
    "rank_views": 32,
    "rank_surge": 25
@@ -648,8 +648,8 @@
    "channel": "국가데이터처",
    "category": "처",
    "channel_id": "UCe6rgzW5OHfqJO8nB9MmH2Q",
-   "baseline_median": 637,
-   "ratio": 99.14,
+   "baseline_median": 487,
+   "ratio": 129.68,
    "is_short": true,
    "rank_views": 37,
    "rank_surge": 7
@@ -676,15 +676,15 @@
    "url": "https://www.youtube.com/watch?v=Yye_gpSrXEQ",
    "thumbnail": "https://i2.ytimg.com/vi/Yye_gpSrXEQ/hqdefault.jpg",
    "published": "2026-11-25T09:00:33+00:00",
-   "views": 59958,
+   "views": 58487,
    "channel": "재정경제부",
    "category": "부",
    "channel_id": "UCnrPF6de3KuHZy3c2ZkqcMA",
    "baseline_median": 18374,
-   "ratio": 3.26,
+   "ratio": 3.18,
    "is_short": true,
    "rank_views": 39,
-   "rank_surge": 48
+   "rank_surge": 49
   },
   {
    "id": "vnGdG5nQZvI",
@@ -748,7 +748,7 @@
    "ratio": 0.71,
    "is_short": false,
    "rank_views": 43,
-   "rank_surge": 124
+   "rank_surge": 123
   },
   {
    "id": "UcoE5C2lkpA",
@@ -760,8 +760,8 @@
    "channel": "중소벤처기업부",
    "category": "부",
    "channel_id": "UCaiBniKLomFVHcb5zt3lnfQ",
-   "baseline_median": 5079,
-   "ratio": 9.97,
+   "baseline_median": 5075,
+   "ratio": 9.98,
    "is_short": true,
    "rank_views": 44,
    "rank_surge": 31
@@ -780,7 +780,7 @@
    "ratio": 1.2,
    "is_short": true,
    "rank_views": 45,
-   "rank_surge": 89
+   "rank_surge": 91
   },
   {
    "id": "V1YQbDkTGL8",
@@ -796,7 +796,7 @@
    "ratio": 1.14,
    "is_short": true,
    "rank_views": 46,
-   "rank_surge": 94
+   "rank_surge": 95
   },
   {
    "id": "B7SS6Yvuw-E",
@@ -804,7 +804,7 @@
    "url": "https://www.youtube.com/watch?v=B7SS6Yvuw-E",
    "thumbnail": "https://i3.ytimg.com/vi/B7SS6Yvuw-E/hqdefault.jpg",
    "published": "2026-11-25T07:06:24+00:00",
-   "views": 37423,
+   "views": 37470,
    "channel": "통일부",
    "category": "부",
    "channel_id": "UCkxOASipmR5wPoLbGUP4QPA",
@@ -812,7 +812,7 @@
    "ratio": 0.81,
    "is_short": false,
    "rank_views": 47,
-   "rank_surge": 114
+   "rank_surge": 113
   },
   {
    "id": "omCVM4kSMjc",
@@ -828,7 +828,7 @@
    "ratio": 1.69,
    "is_short": true,
    "rank_views": 48,
-   "rank_surge": 69
+   "rank_surge": 70
   },
   {
    "id": "rSMPDk6CoJI",
@@ -836,7 +836,7 @@
    "url": "https://www.youtube.com/watch?v=rSMPDk6CoJI",
    "thumbnail": "https://i3.ytimg.com/vi/rSMPDk6CoJI/hqdefault.jpg",
    "published": "2026-11-25T00:23:30+00:00",
-   "views": 36942,
+   "views": 36978,
    "channel": "기후에너지환경부",
    "category": "부",
    "channel_id": "UCcyXjAdiepuKgmJO2C2fEmA",
@@ -844,7 +844,7 @@
    "ratio": 1.1,
    "is_short": true,
    "rank_views": 49,
-   "rank_surge": 97
+   "rank_surge": 98
   },
   {
    "id": "VZjyzZmcsgQ",
@@ -860,7 +860,7 @@
    "ratio": 1.65,
    "is_short": false,
    "rank_views": 50,
-   "rank_surge": 71
+   "rank_surge": 72
   },
   {
    "id": "HmITw_l4Pag",
@@ -888,11 +888,11 @@
    "channel": "국가데이터처",
    "category": "처",
    "channel_id": "UCe6rgzW5OHfqJO8nB9MmH2Q",
-   "baseline_median": 637,
-   "ratio": 53.31,
+   "baseline_median": 487,
+   "ratio": 69.73,
    "is_short": false,
    "rank_views": 52,
-   "rank_surge": 12
+   "rank_surge": 10
   },
   {
    "id": "qUUX635Cvkg",
@@ -920,7 +920,7 @@
    "channel": "국토교통부",
    "category": "부",
    "channel_id": "UC0G0Z05LATPtpUkxeOrEjOA",
-   "baseline_median": 331628,
+   "baseline_median": 331629,
    "ratio": 0.09,
    "is_short": false,
    "rank_views": 54,
@@ -932,12 +932,12 @@
    "url": "https://www.youtube.com/watch?v=CLZqRDTJ23I",
    "thumbnail": "https://i4.ytimg.com/vi/CLZqRDTJ23I/hqdefault.jpg",
    "published": "2026-11-25T08:00:37+00:00",
-   "views": 29577,
+   "views": 29600,
    "channel": "기상청",
    "category": "청",
    "channel_id": "UCI110BywhJpYRC1XY_rSMiQ",
    "baseline_median": 4334,
-   "ratio": 6.82,
+   "ratio": 6.83,
    "is_short": false,
    "rank_views": 55,
    "rank_surge": 37
@@ -968,7 +968,7 @@
    "channel": "중소벤처기업부",
    "category": "부",
    "channel_id": "UCaiBniKLomFVHcb5zt3lnfQ",
-   "baseline_median": 5079,
+   "baseline_median": 5075,
    "ratio": 4.28,
    "is_short": true,
    "rank_views": 57,
@@ -988,7 +988,7 @@
    "ratio": 0.64,
    "is_short": true,
    "rank_views": 58,
-   "rank_surge": 128
+   "rank_surge": 127
   },
   {
    "id": "SB9d_5mk_xc",
@@ -1004,7 +1004,7 @@
    "ratio": 0.93,
    "is_short": true,
    "rank_views": 59,
-   "rank_surge": 109
+   "rank_surge": 107
   },
   {
    "id": "uHP8Bz8ATWo",
@@ -1030,12 +1030,12 @@
    "url": "https://www.youtube.com/watch?v=gLmmIeUXWG0",
    "thumbnail": "https://i4.ytimg.com/vi/gLmmIeUXWG0/hqdefault.jpg",
    "published": "2026-11-24T02:45:20+00:00",
-   "views": 942246,
+   "views": 949444,
    "channel": "행정안전부",
    "category": "부",
    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 969.39,
+   "baseline_median": 854,
+   "ratio": 1111.76,
    "is_short": true,
    "rank_views": 1,
    "rank_surge": 1
@@ -1050,8 +1050,8 @@
    "channel": "행정안전부",
    "category": "부",
    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 633.4,
+   "baseline_median": 854,
+   "ratio": 720.92,
    "is_short": true,
    "rank_views": 3,
    "rank_surge": 2
@@ -1066,8 +1066,8 @@
    "channel": "행정안전부",
    "category": "부",
    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 397.4,
+   "baseline_median": 854,
+   "ratio": 452.31,
    "is_short": false,
    "rank_views": 5,
    "rank_surge": 3
@@ -1098,8 +1098,8 @@
    "channel": "행정안전부",
    "category": "부",
    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 241.45,
+   "baseline_median": 854,
+   "ratio": 274.81,
    "is_short": true,
    "rank_views": 13,
    "rank_surge": 5
@@ -1130,8 +1130,8 @@
    "channel": "국가데이터처",
    "category": "처",
    "channel_id": "UCe6rgzW5OHfqJO8nB9MmH2Q",
-   "baseline_median": 637,
-   "ratio": 99.14,
+   "baseline_median": 487,
+   "ratio": 129.68,
    "is_short": true,
    "rank_views": 37,
    "rank_surge": 7
@@ -1142,14 +1142,14 @@
    "url": "https://www.youtube.com/watch?v=1ME0movL6_E",
    "thumbnail": "https://i2.ytimg.com/vi/1ME0movL6_E/hqdefault.jpg",
    "published": "2026-11-24T05:42:55+00:00",
-   "views": 82799,
+   "views": 83891,
    "channel": "행정안전부",
    "category": "부",
    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
-   "baseline_median": 972,
-   "ratio": 85.18,
+   "baseline_median": 854,
+   "ratio": 98.23,
    "is_short": true,
-   "rank_views": 28,
+   "rank_views": 27,
    "rank_surge": 8
   },
   {
@@ -1169,38 +1169,6 @@
    "rank_surge": 9
   },
   {
-   "id": "n7jLxGTm8dY",
-   "title": "올겨울 따뜻할까, 기습 한파 올까? (26년 12월~27년 2월) ❄️ | 기상청이 알려드립니다",
-   "url": "https://www.youtube.com/watch?v=n7jLxGTm8dY",
-   "thumbnail": "https://i3.ytimg.com/vi/n7jLxGTm8dY/hqdefault.jpg",
-   "published": "2026-11-28T02:00:07+00:00",
-   "views": 293149,
-   "channel": "기상청",
-   "category": "청",
-   "channel_id": "UCI110BywhJpYRC1XY_rSMiQ",
-   "baseline_median": 4334,
-   "ratio": 67.64,
-   "is_short": false,
-   "rank_views": 11,
-   "rank_surge": 10
-  },
-  {
-   "id": "SrXgUiHD35Y",
-   "title": "랩으로 헌혈 좀 할께요",
-   "url": "https://www.youtube.com/watch?v=SrXgUiHD35Y",
-   "thumbnail": "https://i4.ytimg.com/vi/SrXgUiHD35Y/hqdefault.jpg",
-   "published": "2026-11-23T15:26:14+00:00",
-   "views": 87627,
-   "channel": "보건복지부",
-   "category": "부",
-   "channel_id": "UCRsetXyMdNsR4M9KvA-a_fg",
-   "baseline_median": 1515,
-   "ratio": 57.84,
-   "is_short": true,
-   "rank_views": 25,
-   "rank_surge": 11
-  },
-  {
    "id": "WSW2ZlHNHO8",
    "title": "[과학 속 데이터 이야기] 세균이 사라진 세상, 정말 더 살기 좋아질까?",
    "url": "https://www.youtube.com/watch?v=WSW2ZlHNHO8",
@@ -1210,10 +1178,42 @@
    "channel": "국가데이터처",
    "category": "처",
    "channel_id": "UCe6rgzW5OHfqJO8nB9MmH2Q",
-   "baseline_median": 637,
-   "ratio": 53.31,
+   "baseline_median": 487,
+   "ratio": 69.73,
    "is_short": false,
    "rank_views": 52,
+   "rank_surge": 10
+  },
+  {
+   "id": "n7jLxGTm8dY",
+   "title": "올겨울 따뜻할까, 기습 한파 올까? (26년 12월~27년 2월) ❄️ | 기상청이 알려드립니다",
+   "url": "https://www.youtube.com/watch?v=n7jLxGTm8dY",
+   "thumbnail": "https://i3.ytimg.com/vi/n7jLxGTm8dY/hqdefault.jpg",
+   "published": "2026-11-28T02:00:07+00:00",
+   "views": 293393,
+   "channel": "기상청",
+   "category": "청",
+   "channel_id": "UCI110BywhJpYRC1XY_rSMiQ",
+   "baseline_median": 4334,
+   "ratio": 67.7,
+   "is_short": false,
+   "rank_views": 11,
+   "rank_surge": 11
+  },
+  {
+   "id": "SrXgUiHD35Y",
+   "title": "랩으로 헌혈 좀 할께요",
+   "url": "https://www.youtube.com/watch?v=SrXgUiHD35Y",
+   "thumbnail": "https://i4.ytimg.com/vi/SrXgUiHD35Y/hqdefault.jpg",
+   "published": "2026-11-23T15:26:14+00:00",
+   "views": 87681,
+   "channel": "보건복지부",
+   "category": "부",
+   "channel_id": "UCRsetXyMdNsR4M9KvA-a_fg",
+   "baseline_median": 1515,
+   "ratio": 57.88,
+   "is_short": true,
+   "rank_views": 25,
    "rank_surge": 12
   },
   {
@@ -1229,7 +1229,7 @@
    "baseline_median": 1753,
    "ratio": 47.72,
    "is_short": false,
-   "rank_views": 27,
+   "rank_views": 28,
    "rank_surge": 13
   },
   {
@@ -1274,10 +1274,10 @@
    "channel": "새만금개발청",
    "category": "청",
    "channel_id": "UCzjakUdlodfWxjliHmzgNYw",
-   "baseline_median": 2824,
-   "ratio": 38.91,
+   "baseline_median": 2782,
+   "ratio": 39.5,
    "is_short": false,
-   "rank_views": 22,
+   "rank_views": 21,
    "rank_surge": 16
   },
   {
@@ -1306,8 +1306,8 @@
    "channel": "국가데이터처",
    "category": "처",
    "channel_id": "UCe6rgzW5OHfqJO8nB9MmH2Q",
-   "baseline_median": 637,
-   "ratio": 25.93,
+   "baseline_median": 487,
+   "ratio": 33.92,
    "is_short": true,
    "rank_views": 65,
    "rank_surge": 18
@@ -1334,7 +1334,7 @@
    "url": "https://www.youtube.com/watch?v=oxPpRZtg4G0",
    "thumbnail": "https://i4.ytimg.com/vi/oxPpRZtg4G0/hqdefault.jpg",
    "published": "2026-11-25T09:23:34+00:00",
-   "views": 74735,
+   "views": 74775,
    "channel": "국방부",
    "category": "부",
    "channel_id": "UCoreZRRtVpu521wZNJWfUqQ",
@@ -1418,8 +1418,8 @@
    "channel": "중소벤처기업부",
    "category": "부",
    "channel_id": "UCaiBniKLomFVHcb5zt3lnfQ",
-   "baseline_median": 5079,
-   "ratio": 13.35,
+   "baseline_median": 5075,
+   "ratio": 13.36,
    "is_short": false,
    "rank_views": 32,
    "rank_surge": 25
@@ -1514,8 +1514,8 @@
    "channel": "중소벤처기업부",
    "category": "부",
    "channel_id": "UCaiBniKLomFVHcb5zt3lnfQ",
-   "baseline_median": 5079,
-   "ratio": 9.97,
+   "baseline_median": 5075,
+   "ratio": 9.98,
    "is_short": true,
    "rank_views": 44,
    "rank_surge": 31
@@ -1606,12 +1606,12 @@
    "url": "https://www.youtube.com/watch?v=CLZqRDTJ23I",
    "thumbnail": "https://i4.ytimg.com/vi/CLZqRDTJ23I/hqdefault.jpg",
    "published": "2026-11-25T08:00:37+00:00",
-   "views": 29577,
+   "views": 29600,
    "channel": "기상청",
    "category": "청",
    "channel_id": "UCI110BywhJpYRC1XY_rSMiQ",
    "baseline_median": 4334,
-   "ratio": 6.82,
+   "ratio": 6.83,
    "is_short": false,
    "rank_views": 55,
    "rank_surge": 37
@@ -1622,14 +1622,14 @@
    "url": "https://www.youtube.com/watch?v=lwHLGccepRQ",
    "thumbnail": "https://i1.ytimg.com/vi/lwHLGccepRQ/hqdefault.jpg",
    "published": "2026-11-26T09:40:35+00:00",
-   "views": 110900,
+   "views": 95343,
    "channel": "재정경제부",
    "category": "부",
    "channel_id": "UCnrPF6de3KuHZy3c2ZkqcMA",
    "baseline_median": 18374,
-   "ratio": 6.04,
+   "ratio": 5.19,
    "is_short": false,
-   "rank_views": 20,
+   "rank_views": 22,
    "rank_surge": 38
   },
   {
@@ -1674,7 +1674,7 @@
    "channel": "중소벤처기업부",
    "category": "부",
    "channel_id": "UCaiBniKLomFVHcb5zt3lnfQ",
-   "baseline_median": 5079,
+   "baseline_median": 5075,
    "ratio": 4.28,
    "is_short": true,
    "rank_views": 57,
@@ -1722,8 +1722,8 @@
    "channel": "재외동포청",
    "category": "청",
    "channel_id": "UCD8N3qnDQi8ePyMfFNSdJyg",
-   "baseline_median": 693,
-   "ratio": 3.59,
+   "baseline_median": 711,
+   "ratio": 3.5,
    "is_short": false,
    "rank_views": 116,
    "rank_surge": 44
@@ -1738,8 +1738,8 @@
    "channel": "재외동포청",
    "category": "청",
    "channel_id": "UCD8N3qnDQi8ePyMfFNSdJyg",
-   "baseline_median": 693,
-   "ratio": 3.56,
+   "baseline_median": 711,
+   "ratio": 3.47,
    "is_short": false,
    "rank_views": 117,
    "rank_surge": 45
@@ -1750,7 +1750,7 @@
    "url": "https://www.youtube.com/watch?v=csuSBQOdfOM",
    "thumbnail": "https://i4.ytimg.com/vi/csuSBQOdfOM/hqdefault.jpg",
    "published": "2026-11-27T00:19:00+00:00",
-   "views": 14689,
+   "views": 14701,
    "channel": "조달청",
    "category": "청",
    "channel_id": "UCCSCFEMcWJCeJuNSY85h4pA",
@@ -1770,27 +1770,11 @@
    "channel": "문화체육관광부",
    "category": "부",
    "channel_id": "UCXXA3M3rNQ1NTJZyUJOekPw",
-   "baseline_median": 43304,
+   "baseline_median": 43305,
    "ratio": 3.3,
    "is_short": true,
    "rank_views": 19,
    "rank_surge": 47
-  },
-  {
-   "id": "Yye_gpSrXEQ",
-   "title": "수출 1조 달러? 묻고 따블로 가! ㅣ 재경이네 경제극장 EP.2",
-   "url": "https://www.youtube.com/watch?v=Yye_gpSrXEQ",
-   "thumbnail": "https://i2.ytimg.com/vi/Yye_gpSrXEQ/hqdefault.jpg",
-   "published": "2026-11-25T09:00:33+00:00",
-   "views": 59958,
-   "channel": "재정경제부",
-   "category": "부",
-   "channel_id": "UCnrPF6de3KuHZy3c2ZkqcMA",
-   "baseline_median": 18374,
-   "ratio": 3.26,
-   "is_short": true,
-   "rank_views": 39,
-   "rank_surge": 48
   },
   {
    "id": "t8u2PxrTld4",
@@ -1806,6 +1790,22 @@
    "ratio": 3.23,
    "is_short": true,
    "rank_views": 95,
+   "rank_surge": 48
+  },
+  {
+   "id": "Yye_gpSrXEQ",
+   "title": "수출 1조 달러? 묻고 따블로 가! ㅣ 재경이네 경제극장 EP.2",
+   "url": "https://www.youtube.com/watch?v=Yye_gpSrXEQ",
+   "thumbnail": "https://i2.ytimg.com/vi/Yye_gpSrXEQ/hqdefault.jpg",
+   "published": "2026-11-25T09:00:33+00:00",
+   "views": 58487,
+   "channel": "재정경제부",
+   "category": "부",
+   "channel_id": "UCnrPF6de3KuHZy3c2ZkqcMA",
+   "baseline_median": 18374,
+   "ratio": 3.18,
+   "is_short": true,
+   "rank_views": 39,
    "rank_surge": 49
   },
   {
@@ -1814,7 +1814,7 @@
    "url": "https://www.youtube.com/watch?v=2s1gSGEIqgs",
    "thumbnail": "https://i3.ytimg.com/vi/2s1gSGEIqgs/hqdefault.jpg",
    "published": "2026-11-25T08:55:11+00:00",
-   "views": 6181,
+   "views": 6179,
    "channel": "인사혁신처",
    "category": "처",
    "channel_id": "UCTlXbNVlKyqLmDTqmlrdEFA",
@@ -1850,7 +1850,7 @@
    "channel": "금융위원회",
    "category": "위원회",
    "channel_id": "UCuJz-PXNMdWQr6TNM4htENw",
-   "baseline_median": 459,
+   "baseline_median": 458,
    "ratio": 3.0,
    "is_short": false,
    "rank_views": 153,
@@ -1914,8 +1914,8 @@
    "channel": "재외동포청",
    "category": "청",
    "channel_id": "UCD8N3qnDQi8ePyMfFNSdJyg",
-   "baseline_median": 693,
-   "ratio": 2.69,
+   "baseline_median": 711,
+   "ratio": 2.62,
    "is_short": false,
    "rank_views": 133,
    "rank_surge": 56
@@ -1962,7 +1962,7 @@
    "channel": "국가보훈부",
    "category": "부",
    "channel_id": "UClvT0GWxHHznabonSbWf7cg",
-   "baseline_median": 6021,
+   "baseline_median": 6024,
    "ratio": 2.47,
    "is_short": true,
    "rank_views": 67,

@@ -211,13 +211,15 @@ def build_data(channels: list[dict], skip_shorts: bool = False) -> dict:
             except ValueError:
                 return None
 
-        # 채널 '평소' 기준: 최근 7일 밖 영상들의 조회수 중앙값 (부족하면 피드 전체 중앙값)
+        # 채널 '평소' 기준: 7일 밖 영상이 충분하면(5개 이상) 그 중앙값,
+        # 부족한 채널은 이 영상만 뺀 피드 전체 중앙값 (피드가 15개뿐이라 경계에서 흔들리지 않게)
         older = [v["views"] for v in feed_videos if (to_dt(v) and to_dt(v) < cutoff) and v["views"] is not None]
-        if len(older) >= 3:
-            baseline = statistics.median(older)
-        else:
-            allv = [v["views"] for v in feed_videos if v["views"] is not None]
-            baseline = statistics.median(allv) if allv else 0
+
+        def baseline_for(vid):
+            if len(older) >= 5:
+                return statistics.median(older)
+            others = [x["views"] for x in feed_videos if x["id"] != vid and x["views"] is not None]
+            return statistics.median(others) if others else 0
 
         for v in feed_videos:
             pub = to_dt(v)
@@ -227,6 +229,7 @@ def build_data(channels: list[dict], skip_shorts: bool = False) -> dict:
             v["channel"] = ch["name"]
             v["category"] = ch.get("category", "")
             v["channel_id"] = ch["channel_id"]
+            baseline = baseline_for(v["id"])
             v["baseline_median"] = int(baseline) if baseline else 0
             views = v["views"] or 0
             v["ratio"] = round(views / baseline, 2) if baseline and baseline > 0 else None
