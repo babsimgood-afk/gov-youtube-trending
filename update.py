@@ -5,7 +5,8 @@
 
 channels.json(51개 기관)을 읽어 각 채널의 YouTube RSS에서 최신 15개 영상을 병렬 수집하고,
 최근 7일 영상에 대해 ① 절대 조회수 순위와 ② 채널 평소(중앙값) 대비 급상승 배수를 계산한 뒤,
-상위 후보의 쇼츠/일반 여부를 판별해 data.json 과 index.html 을 생성한다.
+상위 후보 영상(조회수·급상 각 상위 60개, 화면에 노출되는 카드 전체)에 대해
+쇼츠/일반 여부를 판별하고 data.json 과 index.html 을 생성한다.
 
 사용법:
     python3 update.py               # 전체 실행 (data.json + index.html 생성)
@@ -39,7 +40,7 @@ HTML_PATH = BASE_DIR / "index.html"
 KST = timezone(timedelta(hours=9))
 RSS_URL = "https://www.youtube.com/feeds/videos.xml?channel_id={cid}"
 WINDOW_DAYS = 7            # 최근 7일 이내 업로드 영상 대상
-TOP_N = 50                 # 각 기준 상위 50개 합집합을 쇼츠 판별 후보로
+TOP_N = 50                 # (참고) 각 기준 상위 50개 — 쇼츠 판별은 표시 목록 전체(MAX_LIST) 기준
 MIN_VIEWS = 1000           # 급상승 배수 계산 최소 조회수 (노이즈 방지)
 MAX_LIST = 60              # 탭별 화면 표시 최대 개수
 USER_AGENT = (
@@ -244,8 +245,8 @@ def build_data(channels: list[dict], skip_shorts: bool = False) -> dict:
     for i, v in enumerate(by_surge, 1):
         v["rank_surge"] = i
 
-    # 쇼츠 판별 후보: 각 기준 상위 TOP_N 합집합
-    candidates = {v["id"]: v for v in by_views[:TOP_N] + by_surge[:TOP_N]}
+    # 쇼츠 판별 후보: 두 기준의 표시 목록(각 상위 MAX_LIST) 합집합 → 화면에 뜨는 모든 카드에 뱃지 부여
+    candidates = {v["id"]: v for v in by_views[:MAX_LIST] + by_surge[:MAX_LIST]}
     if skip_shorts:
         log("쇼츠 판별 생략(--skip-shorts)")
         for v in candidates.values():
