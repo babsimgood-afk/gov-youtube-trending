@@ -1,0 +1,359 @@
+[
+  {
+    "name": "감사원",
+    "category": "기타",
+    "handle": "@감사원korea",
+    "channel_id": "UCrJg3XiFhmVPP9HIN1cl_ZQ",
+    "url": "https://www.youtube.com/channel/UCrJg3XiFhmVPP9HIN1cl_ZQ"
+  },
+  {
+    "name": "개인정보보호위원회",
+    "category": "위원회",
+    "handle": "@pipc_pr",
+    "channel_id": "UCw2JwMaSmtR5VRnc9WjH3Hg",
+    "url": "https://www.youtube.com/channel/UCw2JwMaSmtR5VRnc9WjH3Hg"
+  },
+  {
+    "name": "검찰청",
+    "category": "청",
+    "handle": "@spbstv",
+    "channel_id": "UCbLhiGCUNY0ufWIATLCnBrw",
+    "url": "https://www.youtube.com/channel/UCbLhiGCUNY0ufWIATLCnBrw"
+  },
+  {
+    "name": "경찰청",
+    "category": "청",
+    "handle": "@경찰청",
+    "channel_id": "UC7-PyZbi_QIthI3WFtopzLw",
+    "url": "https://www.youtube.com/channel/UC7-PyZbi_QIthI3WFtopzLw"
+  },
+  {
+    "name": "대통령경호처",
+    "category": "처",
+    "handle": "@대통령경호처",
+    "channel_id": "UCsIvXMp-dXksyQ9wrj7o-ZQ",
+    "url": "https://www.youtube.com/channel/UCsIvXMp-dXksyQ9wrj7o-ZQ"
+  },
+  {
+    "name": "고용노동부",
+    "category": "부",
+    "handle": "@moelkorea",
+    "channel_id": "UC_fFLoUU8NzaZ0G7jlE1DQA",
+    "url": "https://www.youtube.com/channel/UC_fFLoUU8NzaZ0G7jlE1DQA"
+  },
+  {
+    "name": "공정거래위원회",
+    "category": "위원회",
+    "handle": "@KorFTCTV",
+    "channel_id": "UCMJT0eTibuW_AZEEBecrkng",
+    "url": "https://www.youtube.com/channel/UCMJT0eTibuW_AZEEBecrkng"
+  },
+  {
+    "name": "과학기술정보통신부",
+    "category": "부",
+    "handle": "@withmsip",
+    "channel_id": "UCjeajitvt5U76154ynrVzAA",
+    "url": "https://www.youtube.com/channel/UCjeajitvt5U76154ynrVzAA"
+  },
+  {
+    "name": "관세청",
+    "category": "청",
+    "handle": "@대한민국관세청",
+    "channel_id": "UCYwx4uxuwZ0i_hdjaHmWn-Q",
+    "url": "https://www.youtube.com/channel/UCYwx4uxuwZ0i_hdjaHmWn-Q"
+  },
+  {
+    "name": "교육부",
+    "category": "부",
+    "handle": "@교육부",
+    "channel_id": "UCexUyFaq9YH7XJfCQzVR_jg",
+    "url": "https://www.youtube.com/channel/UCexUyFaq9YH7XJfCQzVR_jg"
+  },
+  {
+    "name": "국가데이터처",
+    "category": "처",
+    "handle": "@MODS_korea",
+    "channel_id": "UCe6rgzW5OHfqJO8nB9MmH2Q",
+    "url": "https://www.youtube.com/channel/UCe6rgzW5OHfqJO8nB9MmH2Q"
+  },
+  {
+    "name": "국가보훈부",
+    "category": "부",
+    "handle": "@mpvakorea",
+    "channel_id": "UClvT0GWxHHznabonSbWf7cg",
+    "url": "https://www.youtube.com/channel/UClvT0GWxHHznabonSbWf7cg"
+  },
+  {
+    "name": "국가유산청",
+    "category": "청",
+    "handle": "@khs_pr",
+    "channel_id": "UCxWZbyZ-UhohFp3BYNh2d7Q",
+    "url": "https://www.youtube.com/channel/UCxWZbyZ-UhohFp3BYNh2d7Q"
+  },
+  {
+    "name": "국무총리실",
+    "category": "실",
+    "handle": "@PrimeministerKR",
+    "channel_id": "UCbdeHam35cqnRNdVT3Y0ldg",
+    "url": "https://www.youtube.com/channel/UCbdeHam35cqnRNdVT3Y0ldg"
+  },
+  {
+    "name": "국민권익위원회",
+    "category": "위원회",
+    "handle": "@acrc",
+    "channel_id": "UCUAYkowhhWi7W5EPHpSO_gg",
+    "url": "https://www.youtube.com/channel/UCUAYkowhhWi7W5EPHpSO_gg"
+  },
+  {
+    "name": "국방부",
+    "category": "부",
+    "handle": "@ROK_MND",
+    "channel_id": "UCoreZRRtVpu521wZNJWfUqQ",
+    "url": "https://www.youtube.com/channel/UCoreZRRtVpu521wZNJWfUqQ"
+  },
+  {
+    "name": "국세청",
+    "category": "청",
+    "handle": "@ntskorea",
+    "channel_id": "UCVTdK_EozBDQ7ICMPJdbpzQ",
+    "url": "https://www.youtube.com/channel/UCVTdK_EozBDQ7ICMPJdbpzQ"
+  },
+  {
+    "name": "국토교통부",
+    "category": "부",
+    "handle": "@korealand",
+    "channel_id": "UC0G0Z05LATPtpUkxeOrEjOA",
+    "url": "https://www.youtube.com/channel/UC0G0Z05LATPtpUkxeOrEjOA"
+  },
+  {
+    "name": "금융위원회",
+    "category": "위원회",
+    "handle": "@FSCKorea",
+    "channel_id": "UCuJz-PXNMdWQr6TNM4htENw",
+    "url": "https://www.youtube.com/channel/UCuJz-PXNMdWQr6TNM4htENw"
+  },
+  {
+    "name": "기상청",
+    "category": "청",
+    "handle": "@기상청",
+    "channel_id": "UCI110BywhJpYRC1XY_rSMiQ",
+    "url": "https://www.youtube.com/channel/UCI110BywhJpYRC1XY_rSMiQ"
+  },
+  {
+    "name": "기획예산처",
+    "category": "처",
+    "handle": "@기획예산처",
+    "channel_id": "UCyYtDUKiBPlqOZ9PUJlRjbA",
+    "url": "https://www.youtube.com/channel/UCyYtDUKiBPlqOZ9PUJlRjbA"
+  },
+  {
+    "name": "기후에너지환경부",
+    "category": "부",
+    "handle": "@mceekorea",
+    "channel_id": "UCcyXjAdiepuKgmJO2C2fEmA",
+    "url": "https://www.youtube.com/channel/UCcyXjAdiepuKgmJO2C2fEmA"
+  },
+  {
+    "name": "농림축산식품부",
+    "category": "부",
+    "handle": "@mafrakorea",
+    "channel_id": "UC014CTCdGJzeQfJtxnnMyjQ",
+    "url": "https://www.youtube.com/channel/UC014CTCdGJzeQfJtxnnMyjQ"
+  },
+  {
+    "name": "농촌진흥청",
+    "category": "청",
+    "handle": "@rdakorea",
+    "channel_id": "UCLUJsGYtuS2vRovTGqSCbbw",
+    "url": "https://www.youtube.com/channel/UCLUJsGYtuS2vRovTGqSCbbw"
+  },
+  {
+    "name": "문화체육관광부",
+    "category": "부",
+    "handle": "@문화체육관광부",
+    "channel_id": "UCXXA3M3rNQ1NTJZyUJOekPw",
+    "url": "https://www.youtube.com/channel/UCXXA3M3rNQ1NTJZyUJOekPw"
+  },
+  {
+    "name": "방위사업청",
+    "category": "청",
+    "handle": "@dapapr",
+    "channel_id": "UCYxEwCUBTZQrWEQtZCn6-aQ",
+    "url": "https://www.youtube.com/channel/UCYxEwCUBTZQrWEQtZCn6-aQ"
+  },
+  {
+    "name": "법무부",
+    "category": "부",
+    "handle": "@mojjustice01",
+    "channel_id": "UCv98wlLoiNXta0k34cy0zvA",
+    "url": "https://www.youtube.com/channel/UCv98wlLoiNXta0k34cy0zvA"
+  },
+  {
+    "name": "법제처",
+    "category": "처",
+    "handle": "@moleg1234",
+    "channel_id": "UCBzWK8pO62qviwa0yPQWo3w",
+    "url": "https://www.youtube.com/channel/UCBzWK8pO62qviwa0yPQWo3w"
+  },
+  {
+    "name": "병무청",
+    "category": "청",
+    "handle": "@MMA15889090",
+    "channel_id": "UC3PdND6r4mRtoAgp59jfbDg",
+    "url": "https://www.youtube.com/channel/UC3PdND6r4mRtoAgp59jfbDg"
+  },
+  {
+    "name": "보건복지부",
+    "category": "부",
+    "handle": "@보건복지부",
+    "channel_id": "UCRsetXyMdNsR4M9KvA-a_fg",
+    "url": "https://www.youtube.com/channel/UCRsetXyMdNsR4M9KvA-a_fg"
+  },
+  {
+    "name": "산림청",
+    "category": "청",
+    "handle": "@forestgokr",
+    "channel_id": "UCBZxglYCbIkkvw1CAAJhOVw",
+    "url": "https://www.youtube.com/channel/UCBZxglYCbIkkvw1CAAJhOVw"
+  },
+  {
+    "name": "산업통상부",
+    "category": "부",
+    "handle": "@motirkorea",
+    "channel_id": "UCoNGys8NV8iInPK-AyTSgTA",
+    "url": "https://www.youtube.com/channel/UCoNGys8NV8iInPK-AyTSgTA"
+  },
+  {
+    "name": "새만금개발청",
+    "category": "청",
+    "handle": "@smgcstory",
+    "channel_id": "UCzjakUdlodfWxjliHmzgNYw",
+    "url": "https://www.youtube.com/channel/UCzjakUdlodfWxjliHmzgNYw"
+  },
+  {
+    "name": "성평등가족부",
+    "category": "부",
+    "handle": "@성평등가족부",
+    "channel_id": "UCcgeHR34Rr17yaoaqD0jR2A",
+    "url": "https://www.youtube.com/channel/UCcgeHR34Rr17yaoaqD0jR2A"
+  },
+  {
+    "name": "소방청",
+    "category": "청",
+    "handle": "@NFA_119",
+    "channel_id": "UCbPBCZhgG_kX_1Wb0cdu5lw",
+    "url": "https://www.youtube.com/channel/UCbPBCZhgG_kX_1Wb0cdu5lw"
+  },
+  {
+    "name": "식품의약품안전처",
+    "category": "처",
+    "handle": "@MFDS",
+    "channel_id": "UCtftOV8ehYjzkIYwlok-exw",
+    "url": "https://www.youtube.com/channel/UCtftOV8ehYjzkIYwlok-exw"
+  },
+  {
+    "name": "외교부",
+    "category": "부",
+    "handle": "@MOFAKorea",
+    "channel_id": "UCwRFj9gC3meixU8fqKJdgxA",
+    "url": "https://www.youtube.com/channel/UCwRFj9gC3meixU8fqKJdgxA"
+  },
+  {
+    "name": "우주항공청",
+    "category": "청",
+    "handle": "@kasamedia",
+    "channel_id": "UCVJYk1n9MdioVVTl4Ne9Zjg",
+    "url": "https://www.youtube.com/channel/UCVJYk1n9MdioVVTl4Ne9Zjg"
+  },
+  {
+    "name": "원자력안전위원회",
+    "category": "위원회",
+    "handle": "@nssckorea",
+    "channel_id": "UCxVyhexpXU4nmyLek7FEVaA",
+    "url": "https://www.youtube.com/channel/UCxVyhexpXU4nmyLek7FEVaA"
+  },
+  {
+    "name": "인사혁신처",
+    "category": "처",
+    "handle": "@대한민국_인사혁신처",
+    "channel_id": "UCTlXbNVlKyqLmDTqmlrdEFA",
+    "url": "https://www.youtube.com/channel/UCTlXbNVlKyqLmDTqmlrdEFA"
+  },
+  {
+    "name": "재외동포청",
+    "category": "청",
+    "handle": "@OKAKOREA",
+    "channel_id": "UCD8N3qnDQi8ePyMfFNSdJyg",
+    "url": "https://www.youtube.com/channel/UCD8N3qnDQi8ePyMfFNSdJyg"
+  },
+  {
+    "name": "재정경제부",
+    "category": "부",
+    "handle": "@재정경제부",
+    "channel_id": "UCnrPF6de3KuHZy3c2ZkqcMA",
+    "url": "https://www.youtube.com/channel/UCnrPF6de3KuHZy3c2ZkqcMA"
+  },
+  {
+    "name": "조달청",
+    "category": "청",
+    "handle": "@ppsprno1",
+    "channel_id": "UCCSCFEMcWJCeJuNSY85h4pA",
+    "url": "https://www.youtube.com/channel/UCCSCFEMcWJCeJuNSY85h4pA"
+  },
+  {
+    "name": "중소벤처기업부",
+    "category": "부",
+    "handle": "@bizinfo1357",
+    "channel_id": "UCaiBniKLomFVHcb5zt3lnfQ",
+    "url": "https://www.youtube.com/channel/UCaiBniKLomFVHcb5zt3lnfQ"
+  },
+  {
+    "name": "지식재산처",
+    "category": "처",
+    "handle": "@moipkorea",
+    "channel_id": "UCr_Zc3dPwBZa6wgjLrPwdyA",
+    "url": "https://www.youtube.com/channel/UCr_Zc3dPwBZa6wgjLrPwdyA"
+  },
+  {
+    "name": "질병관리청",
+    "category": "청",
+    "handle": "@KDCAkorea",
+    "channel_id": "UCa7-3Zvxg-5Rfxgu3RQY_gw",
+    "url": "https://www.youtube.com/channel/UCa7-3Zvxg-5Rfxgu3RQY_gw"
+  },
+  {
+    "name": "통일부",
+    "category": "부",
+    "handle": "@mounikorea",
+    "channel_id": "UCkxOASipmR5wPoLbGUP4QPA",
+    "url": "https://www.youtube.com/channel/UCkxOASipmR5wPoLbGUP4QPA"
+  },
+  {
+    "name": "해양경찰청",
+    "category": "청",
+    "handle": "@kcgnmpa",
+    "channel_id": "UCl6GW0nhB6UIL05h2oF3vRA",
+    "url": "https://www.youtube.com/channel/UCl6GW0nhB6UIL05h2oF3vRA"
+  },
+  {
+    "name": "해양수산부",
+    "category": "부",
+    "handle": "@해양수산부",
+    "channel_id": "UCgISSs3Odu2Wj_bhH-GHvnw",
+    "url": "https://www.youtube.com/channel/UCgISSs3Odu2Wj_bhH-GHvnw"
+  },
+  {
+    "name": "행정안전부",
+    "category": "부",
+    "handle": "@withyou3542",
+    "channel_id": "UCzteSXznVjwESizsCcSKSWw",
+    "url": "https://www.youtube.com/channel/UCzteSXznVjwESizsCcSKSWw"
+  },
+  {
+    "name": "행정중심복합도시건설청",
+    "category": "청",
+    "handle": "@행복청",
+    "channel_id": "UCBIUfl6sStj-YSdABt7nc5A",
+    "url": "https://www.youtube.com/channel/UCBIUfl6sStj-YSdABt7nc5A"
+  }
+]
