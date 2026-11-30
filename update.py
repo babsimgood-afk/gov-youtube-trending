@@ -399,7 +399,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   .badge.ch{background:#eef1f5;color:#39485c;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .badge.short{background:var(--short-soft);color:var(--short)}
   .badge.video{background:#eef1f5;color:#5b6878}
-  .title{font-size:13.5px;font-weight:700;line-height:1.36;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+  .title{font-size:13.5px;font-weight:700;line-height:1.36;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
   .title a:hover{color:var(--accent)}
   .stats{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:5px;font-size:11.5px;color:var(--ink3);font-variant-numeric:tabular-nums}
   .stats .v{color:var(--ink2);font-weight:600}
@@ -417,8 +417,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   @media (min-width:640px){
     .thumb{flex-basis:150px;width:150px}
     .title{font-size:14.5px;-webkit-line-clamp:2}
-  }
-</style>
+  }</style>
 </head>
 <body>
 <header>
